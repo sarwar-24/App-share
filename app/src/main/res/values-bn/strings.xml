@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">App Share</string>
+    <string name="tagline">যে কোনো অ্যাপ বা APK আপলোড করে লিংক শেয়ার করুন।</string>
+
+    <!-- Navigation -->
+    <string name="nav_upload">আপলোড</string>
+    <string name="nav_apps">অ্যাপস</string>
+    <string name="nav_links">লিংক</string>
+
+    <!-- Upload Screen -->
+    <string name="hero_title">দ্রুত APK লিংক শেয়ারিং</string>
+    <string name="hero_subtitle">যেকোনো APK বা ইনস্টল করা অ্যাপ সিলেক্ট করুন, মেয়াদ (১–২৪ ঘণ্টা বা আনলিমিটেড) দিন এবং যেকোনো জায়গায় শেয়ার করুন।</string>
+    <string name="pick_apk_title">APK ফাইল সিলেক্ট করুন</string>
+    <string name="pick_apk_subtitle">কোনো অতিরিক্ত পারমিশন ছাড়াই স্টোরেজ থেকে বাছাই করুন</string>
+    <string name="browse_apps_title">ইনস্টল করা অ্যাপ</string>
+    <string name="browse_apps_subtitle">ফোনের যেকোনো অ্যাপ আপলোড করে লিংক তৈরি করুন</string>
+    <string name="delivery_mode_label">শেয়ার পদ্ধতি</string>
+    <string name="mode_cloud">ক্লাউড লিংক</string>
+    <string name="mode_cloud_desc">ইন্টারনেটে যেকোনো জায়গা থেকে ডাউনলোড</string>
+    <string name="mode_wifi">লোকাল Wi-Fi</string>
+    <string name="mode_wifi_desc">একই Wi-Fi বা হটস্পটে দ্রুত শেয়ার</string>
+    <string name="expiry_label">লিংকের মেয়াদ</string>
+    <string name="expiry_unlimited">আনলিমিটেড</string>
+    <string name="expiry_custom_hours">%1$d ঘণ্টা</string>
+    <string name="expiry_custom_hours_plural">%1$d ঘণ্টা</string>
+    <string name="selected_file_label">আপলোডের জন্য প্রস্তুত</string>
+    <string name="change_file">পরিবর্তন</string>
+    <string name="bundle_splits">Split APK গুলো .zip হিসেবে বান্ডেল করুন</string>
+    <string name="upload_and_generate">শেয়ার লিংক তৈরি করুন</string>
+    <string name="start_wifi_share">Wi-Fi শেয়ার শুরু করুন</string>
+    <string name="uploading_status">%1$s এ আপলোড হচ্ছে…</string>
+    <string name="preparing_package">APK প্রস্তুত হচ্ছে…</string>
+    <string name="cancel_upload">বাতিল</string>
+    <string name="upload_complete">লিংক শেয়ারের জন্য প্রস্তুত!</string>
+    <string name="recent_apps_title">ইনস্টল করা অ্যাপ দ্রুত শেয়ার</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="recent_links_title">সক্রিয় লিংক</string>
+    <string name="export_apk_direct">APK ফাইল শেয়ার</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_search_hint">অ্যাপ বা প্যাকেজ নাম খুঁজুন…</string>
+    <string name="filter_user_apps">আমার অ্যাপ</string>
+    <string name="filter_system_apps">সিস্টেম</string>
+    <string name="filter_all_apps">সব</string>
+    <string name="sort_name">নাম</string>
+    <string name="sort_size">সাইজ</string>
+    <string name="sort_recent">আপডেট</string>
+    <string name="no_apps_found">কোনো অ্যাপ পাওয়া যায়নি</string>
+    <string name="loading_apps">ইনস্টল করা অ্যাপ স্ক্যান হচ্ছে…</string>
+    <string name="action_upload">লিংক বানান</string>
+
+    <!-- Links Screen -->
+    <string name="links_title">শেয়ার করা লিংক</string>
+    <string name="filter_active">সক্রিয়</string>
+    <string name="filter_expiring">শীঘ্রই শেষ</string>
+    <string name="filter_expired">মেয়াদোত্তীর্ণ</string>
+    <string name="empty_links_title">এখনও কোনো লিংক নেই</string>
+    <string name="empty_links_subtitle">যেকোনো APK বা অ্যাপ আপলোড করে কাস্টম মেয়াদের ডাউনলোড লিংক তৈরি করুন।</string>
+    <string name="go_to_upload">প্রথম অ্যাপ আপলোড করুন</string>
+    <string name="status_active">সক্রিয়</string>
+    <string name="status_unlimited">আনলিমিটেড</string>
+    <string name="status_expired">মেয়াদোত্তীর্ণ</string>
+    <string name="status_local">লোকাল Wi-Fi</string>
+    <string name="clear_expired">মেয়াদোত্তীর্ণ মুছুন</string>
+    <string name="wifi_server_running">লোকাল Wi-Fi সার্ভার চালু আছে</string>
+    <string name="stop_server">বন্ধ করুন</string>
+    <string name="downloads_count">%1$d বার ডাউনলোড</string>
+
+    <!-- Actions & Feedback -->
+    <string name="action_copy">কপি</string>
+    <string name="action_share">শেয়ার</string>
+    <string name="action_qr">QR কোড</string>
+    <string name="action_open">ওপেন</string>
+    <string name="action_reupload">পুনরায় আপলোড</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_check">যাচাই</string>
+    <string name="copied_to_clipboard">লিংক কপি করা হয়েছে</string>
+    <string name="link_alive">লিংকটি সক্রিয় আছে</string>
+    <string name="link_unreachable">লিংকটি পাওয়া যাচ্ছে না বা মেয়াদ শেষ</string>
+    <string name="qr_dialog_title">ডাউনলোড করতে স্ক্যান করুন</string>
+    <string name="qr_dialog_subtitle">ডাউনলোড লিংকটি খুলতে যেকোনো ফোনের ক্যামেরা দিয়ে এই QR কোড স্ক্যান করুন।</string>
+    <string name="share_qr_image">QR ছবি শেয়ার</string>
+    <string name="no_wifi_error">লোকাল Wi-Fi শেয়ার চালু করতে Wi-Fi বা হটস্পটে কানেক্ট করুন।</string>
+    <string name="server_stopped">লোকাল Wi-Fi সার্ভার বন্ধ করা হয়েছে।</string>
+    <string name="delete_confirm_title">লিংক মুছে ফেলবেন?</string>
+    <string name="delete_confirm_body">এটি App Share হিস্ট্রি থেকে মুছে যাবে। ক্লাউড লিংক সার্ভারের নিয়ম অনুযায়ী স্বয়ংক্রিয়ভাবে শেষ হবে।</string>
+    <string name="cancel">বাতিল</string>
+    <string name="confirm_delete">মুছুন</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="theme_label">থিম মোড</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="default_host_label">ক্লাউড আপলোড হোস্ট</string>
+    <string name="host_auto">অটো (স্মার্ট)</string>
+    <string name="host_catbox">Catbox / Litterbox</string>
+    <string name="host_gofile">Gofile.io</string>
+    <string name="host_auto_note">১–২৪ ঘণ্টার জন্য Litterbox, আনলিমিটেডের জন্য Catbox এবং বড় ফাইলের জন্য Gofile.io ব্যবহার করে।</string>
+    <string name="default_expiry_label">ডিফল্ট লিংক মেয়াদ</string>
+    <string name="storage_note">কোনো অতিরিক্ত স্টোরেজ পারমিশন নেওয়া হয় না। Android SAF ও Package Manager ব্যবহার করা হয়।</string>
+</resources>

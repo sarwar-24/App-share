@@ -1,0 +1,6 @@
+{
+  "name": "App Share",
+  "description": "Upload any installed app or APK file, set a custom 1h–24h or unlimited link expiration, and share real download links or QR codes anywhere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
